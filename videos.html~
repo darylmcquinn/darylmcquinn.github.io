@@ -1,0 +1,139 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>videos.html</title>
+</head>
+<h1>DARYL'S VIDEOS</h1>
+<h2><a href="index.html"> Home</a>---<a href="music.html">Music</a>---<a href="photos.html">Photos</a></h2>
+<body>
+<table width="80%" border="1">
+  <tbody>
+    <tr>
+      <td><a href="https://youtu.be/q5P3DpeLHoo?si=45jP1GRRsdWDjU4R"
+			target="_blank">
+		   <img src="text-images/DroneVideoKYFI.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/7fCrsOnulYs?si=8YNVi4rhqqWa0L1M"
+			target="_blank">
+		   <img src="text-images/BarbaraLewis.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/rx3bDzmABmg?si=5IALCrxLVDQF3UVv"
+			target="_blank">
+		   <img src="text-images/JayCaseService.png" width="300" height="50" alt=""></a></td>
+    </tr>
+    <tr>
+    <td><a href="https://youtu.be/7K5ylY6u9rM?si=QM6QCmo_2zEqjCqF"
+			target="_blank">
+		   <img src="text-images/SundayMorninCominDown.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/3LuLwteiqkQ?si=sd4he-XXbpr-kW69"
+			target="_blank">
+		   <img src="text-images/KinsaleEdinburgh.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/4DpFu_aGq9E?si=daZ0FTnH9mlQFGpw"
+			target="_blank">
+		   <img src="text-images/ForestGroveTree.png" width="300" height="50" alt=""></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://youtu.be/07FJN90jzQA?si=grsUNHAAENqdKMcr"
+			target="_blank">
+		   <img src="text-images/DroneForestGrove.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/BUHnzx8rR90?si=AMD-bwuJ1JsC8C0T"
+			target="_blank">
+		   <img src="text-images/FirstDroneVideo.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/7Y1daOcqmy4?si=Q6WD-Py6alfd9G7c"
+			target="_blank">
+		   <img src="text-images/CityNewOrleans.png" width="300" height="50" alt=""></a></td>
+    </tr>
+    <tr>
+		<td><a href="https://youtu.be/FvSkRAU3x8I?si=u5L9cGx4C-MSVmlX"
+			target="_blank">
+		   <img src="text-images/DarylTrombone.png" width="300" height="50" alt=""></a></td>
+		<td><a href="https://youtu.be/jZ-rpgUHUWY?si=dXfY7bmhbPPQPXIb"
+			target="_blank">
+		   <img src="text-images/NewZealandCruise.png" width="300" height="50" alt=""></a></td>      
+      <td><a href="https://youtu.be/x6LY7PZ8_uQ?si=8dqITkHruOwdFCkN"
+			target="_blank">
+		   <img src="text-images/QuadCopter.png" width="300" height="50" alt=""></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://youtu.be/OMmtFOWnbV0?si=6ZJ10bJrq-D2uMqM"
+			target="_blank">
+		   <img src="text-images/RDSonNews.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/D-at_CBfrA0?si=ir72kVCyCp4rjYE_"
+			target="_blank">
+		   <img src="text-images/EqualityPlay.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/y5uk1VW2t-o?si=vnruQDqXiyd_yviy"
+			target="_blank">
+		   <img src="text-images/VietnamCruise.png" width="300" height="50" alt=""></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://youtu.be/RZJ9p1ir9hU?si=6HKjADIKtdUgL35h"
+			target="_blank">
+		   <img src="text-images/TripToChina.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/R1DRgShhLTk?si=65uNnPLqo_bglG1K"
+			target="_blank">
+		   <img src="text-images/HarleySportster.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/dm-pykcN7vs?si=04_gXiWZSaBSKR-o"
+			target="_blank">
+		   <img src="text-images/Majic108StLucia.png" width="300" height="50" alt=""></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://youtu.be/jvTaAFM9YmM?si=zMSNGCZiNnDFm0Qa"
+			target="_blank">
+		   <img src="text-images/WeddingOpenHouse.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/QutGxTu8sg0?si=izoF-ivZU_Y9XWHt"
+			target="_blank">
+		   <img src="text-images/CelticIsleCruise.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/aCBCfL3utn8?si=zQ_4EfxvJoo1R9MG"
+			target="_blank">
+		   <img src="text-images/RhineRiverCruise.png" width="300" height="50" alt=""></a></td>
+    </tr>
+	 <tr>
+      <td><a href="https://youtu.be/7aBR_hYmZ14?si=KUK6QRM0vjnH7wWY"
+			target="_blank">
+		   <img src="text-images/ScotlandVacation.png" width="300" height="50" alt=""></a></td>
+      <td><a href="https://youtu.be/Dw_E2jwhnS4?si=Ee2P0h0LF05hfUK_"
+			target="_blank">
+		   <img src="text-images/LegendsShowFinale.png" width="300" height="50" alt=""></a></td>
+      <td>&nbsp;</td>
+    </tr>    
+	 <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>  	 
+	 <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>  
+	 <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>      
+    <tr>
+      <td></td>
+      <td><a href="https://youtu.be/eleGaJzl2aU"
+      	target="blank">
+      	<img src="text-images/DarylOnOprah.png" width="300" height="50" alt="Peter Raven with Karen Foss"></a></td>
+      <td><a href="https://youtu.be/FmIxiRdVCdA"
+      	target="blank">
+      	<img src="text-images/PeterRavenWKarenFoss.png" width="300" height="50" alt="Peter Raven with Karen Foss"></a></td>
+    </tr>    
+    <tr>
+      <td><a href="https://youtu.be/CU95Lhh_X1U"
+      	target="_blank">
+         <img src="text-images/PeterRavenPersonOfWeek.png" width="300" height="50" alt="Peter Raven Person of the Week" src==""></a></td>
+      <td><a href="https://youtu.be/4swzKSpiofM" 
+      	target="_blank">
+      	<img src="text-images/DarylMcQuinnMusicClips.png" width="300" height="50" alt="Daryl McQuinn Music Clips"></a></td>
+      <td><a href="https://youtu.be/7iBoePTUao8"
+			target="_blank">
+		   <img src="text-images/EasternSpottedSkunk.png" width="300" height="50" alt="Eastern Spotted Skunk"></a></td>
+    </tr>
+	
+  </tbody>
+</table>
+	
+	
+</body>
+</html>
