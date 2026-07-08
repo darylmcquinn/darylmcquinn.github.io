@@ -1,1 +1,1 @@
-My personal web pages with links to mt videos and photots on Google Drive
+My personal web pages with links to my videos and photots on Google Drive
